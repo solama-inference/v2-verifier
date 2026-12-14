@@ -1,0 +1,14 @@
+.env*
+*.key
+*.pem
+*.log
+node_modules/
+*.f16
+*.gguf
+packets/
+.lake/
+.DS_Store
+Thumbs.db
+*.wire
+*.q4
+v2-cache/
